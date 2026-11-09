@@ -188,17 +188,17 @@ const rankD = [
   { rank:1, name:"Dayane Ramos", pts:7450 },
   { rank:2, name:"Camila Almeida", pts:6000 },
   { rank:3, name:"Cristiane Lirmann", pts:5650 },
-  { rank:4, name:"Eliane Fabrini", pts:4700 },
+  { rank:4, name:"Eliane Fabrini", pts:4850 },
   { rank:5, name:"Julliane Azevedo", pts:3500 },
   { rank:5, name:"Patty Calgaro", pts:3500 },
   { rank:7, name:"Gabriela Bossardi", pts:3250 },
   { rank:8, name:"Ale Nunes", pts:3200 },
   { rank:9, name:"Mauren Colombo", pts:3150 },
-  { rank:10, name:"Fernanda Moreira", pts:2950 },
-  { rank:11, name:"Aimee Garcias", pts:2900 },
-  { rank:11, name:"Aline Henz", pts:2900 },
-  { rank:13, name:"Soraya Palanicki", pts:2750 },
-  { rank:14, name:"Rafaela Almeida", pts:2650 },
+  { rank:9, name:"Rafaela Almeida", pts:3150 },
+  { rank:11, name:"Fernanda Moreira", pts:2950 },
+  { rank:12, name:"Aimee Garcias", pts:2900 },
+  { rank:12, name:"Aline Henz", pts:2900 },
+  { rank:14, name:"Soraya Palanicki", pts:2750 },
   { rank:15, name:"Cintia Claudino", pts:2400 },
   { rank:16, name:"Tatiana Stadler", pts:2300 },
   { rank:17, name:"Danielle Konrad", pts:2250 },
@@ -423,7 +423,6 @@ const rankD = [
   { rank:167, name:"Rafaela Sobreiro", pts:50 },
   { rank:167, name:"Regiane Cardoso", pts:50 },
   { rank:167, name:"Regiane Cordeiro", pts:50 },
-  { rank:167, name:"Regielly Cognialli", pts:50 },
   { rank:167, name:"Regielly Cognialli", pts:50 },
   { rank:167, name:"Roberta Dittrich", pts:50 },
   { rank:167, name:"Roberta Guimaraes", pts:50 },
@@ -728,7 +727,7 @@ const rankings = { C: rankC, D: rankD, E: rankE, Sub15: rankSub15 };
 // ─── LINKS DOS PDFs ──────────────────────────────────────────────
 const pdfLinks = {
   C:     "https://drive.google.com/file/d/1z_LnrUdNM6fUeJT3X-gB6lSVoMLZwJ2c/view?usp=drive_link",
-  D:     "https://drive.google.com/file/d/1hN-gPROFHqt2AsmT9iEiSgQE4JnZIriN/view?usp=drive_link",
+  D:     "https://drive.google.com/file/d/1569cw1Ji-d8nfcMaPuSW3UWMro0Zczb7/view?usp=drive_link",
   E:     "https://drive.google.com/file/d/1eeD3BbCS2s9avN-97bt0MCwuUH5xwulm/view?usp=drive_link",
   Sub15: "https://drive.google.com/file/d/1cUZwPr_sLs_MTdyg2WhBGQv1qf_PY4Dp/view?usp=drive_link",
 };
@@ -863,7 +862,7 @@ function RankItem({ p, i }) {
 function RankingTab() {
   const [cat,setCat] = useState("C");
   const data = rankings[cat] || [];
-  const counts = { C: 153, D: 251, E: 254, Sub15: 23 };
+  const counts = { C: 153, D: 250, E: 254, Sub15: 23 };
   const etapasRealizadas = { C: 16, D: 16, E: 16, Sub15: 6 };
   const catLabels = { C: "CAT C", D: "CAT D", E: "CAT E", Sub15: "SUB 15" };
 
