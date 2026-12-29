@@ -741,7 +741,7 @@ const pdfLinks = {
   C:     "https://drive.google.com/file/d/1xEmC2I8mHtWFCK5A4k0UMEmGsSLEYLFZ/view?usp=sharing",
   D:     "https://drive.google.com/file/d/1FIwmrXdz-fZqEZEIIeYE-H9-Ns_qSZjU/view?usp=drive_link",
   E:     "https://drive.google.com/file/d/1FkFW-9wzU69tSRuRGmz9yBartKYoSSsn/view?usp=drive_link",
-  Sub15: "https://drive.google.com/file/d/1Pw_3gkVVy8ElUvDoh3xWdfUycxR2lwqh/view?usp=drive_link",
+  Sub15: "https://drive.google.com/file/d/1q9oaPVBjaJHKzftH_kzqSlTgq9uY2A9f/view?usp=drive_link",
 };
 
 const etapas = [
