@@ -1,32 +1,44 @@
 import { useState } from "react";
 
-// ─── DESIGN TOKENS ────────────────────────────────────────────────
 const Q = {
-  pink:"#FF2EAD", pinkD:"#c4007f",
-  lime:"#C8E600", limeD:"#8da000",
-  dark:"#1A0012",
-  bg:"#fdf6ff",
-  bgCard:"#ffffff",
-  grayL:"#f0e8f7",
-  gray:"#9b7aaa",
-  border:"#e8d5f5",
-  white:"#fff",
+  pink:     "#FF2EAD",
+  pinkD:    "#CC1A8A",
+  pinkL:    "#FF6FCC",
+  lime:     "#C8E600",
+  limeD:    "#9BB800",
+  white:    "#FFFFFF",
+  bg:       "#FFF0F9",
+  bgCard:   "#FFFFFF",
+  dark:     "#1A0012",
+  gray:     "#8B7A86",
+  grayL:    "#F3EDF1",
+  border:   "#FFD6F0",
 };
 
-function QueensLogo({ size=40 }) {
+function QueensLogo({ size = 48 }) {
   return (
     <svg width={size} height={size} viewBox="0 0 100 100" fill="none">
-      <circle cx="50" cy="50" r="48" fill={Q.dark} stroke={Q.lime} strokeWidth="3"/>
-      <text x="50" y="62" textAnchor="middle" fontFamily="'Bebas Neue',sans-serif"
-        fontSize="42" fill={Q.pink} letterSpacing="2">Q</text>
-      <circle cx="50" cy="20" r="5" fill={Q.lime}/>
-      <circle cx="27" cy="30" r="4" fill={Q.lime}/>
-      <circle cx="73" cy="30" r="4" fill={Q.lime}/>
+      <ellipse cx="68" cy="30" rx="22" ry="22" fill={Q.pink} />
+      <circle cx="62" cy="24" r="3" fill="white" opacity=".8"/>
+      <circle cx="70" cy="24" r="3" fill="white" opacity=".8"/>
+      <circle cx="78" cy="24" r="3" fill="white" opacity=".8"/>
+      <circle cx="62" cy="32" r="3" fill="white" opacity=".8"/>
+      <circle cx="70" cy="32" r="3" fill="white" opacity=".8"/>
+      <circle cx="78" cy="32" r="3" fill="white" opacity=".8"/>
+      <circle cx="66" cy="40" r="3" fill="white" opacity=".8"/>
+      <circle cx="74" cy="40" r="3" fill="white" opacity=".8"/>
+      <rect x="44" y="48" width="8" height="28" rx="4" fill={Q.pink} transform="rotate(-35 44 48)"/>
+      <path d="M10 55 L10 42 L20 50 L30 35 L40 50 L50 42 L50 55 Z" fill={Q.lime}/>
+      <circle cx="10" cy="40" r="3" fill={Q.lime}/>
+      <circle cx="30" cy="33" r="3" fill={Q.lime}/>
+      <circle cx="50" cy="40" r="3" fill={Q.lime}/>
+      <rect x="8" y="55" width="44" height="7" rx="3" fill={Q.lime}/>
+      <path d="M5 68 Q35 62 75 65" stroke={Q.pink} strokeWidth="4" strokeLinecap="round" fill="none"/>
     </svg>
   );
 }
 
-// ─── RANKING OFICIAL Cat C (PDF) ──
+// ─── RANKING Cat C (153 atletas · 16 etapas) ─────────────
 const rankC = [
   { rank:1, name:"Vivi Coelho", pts:4050 },
   { rank:2, name:"Ana Lucia Alge", pts:3000 },
@@ -183,7 +195,7 @@ const rankC = [
   { rank:101, name:"Vanessa Leandro", pts:50 },
 ];
 
-// ─── RANKING OFICIAL Cat D (PDF) ──
+// ─── RANKING Cat D (250 atletas · 16 etapas) ─────────────
 const rankD = [
   { rank:1, name:"Dayane Ramos", pts:7450 },
   { rank:2, name:"Camila Almeida", pts:6000 },
@@ -437,7 +449,7 @@ const rankD = [
   { rank:167, name:"Vivian V Pereira", pts:50 },
 ];
 
-// ─── RANKING OFICIAL Cat E (PDF) ──
+// ─── RANKING Cat E (254 atletas · 16 etapas) ─────────────
 const rankE = [
   { rank:1, name:"Genilma Moura", pts:5850 },
   { rank:2, name:"Julia de Barros", pts:5000 },
@@ -695,44 +707,43 @@ const rankE = [
   { rank:163, name:"Wendy Andreatta", pts:50 },
 ];
 
-// ─── RANKING OFICIAL Sub 15 (PDF) ──
+// ─── RANKING Sub15 (24 atletas · 16 etapas) ────────
 const rankSub15 = [
   { rank:1, name:"Luisa Socher", pts:2000 },
-  { rank:2, name:"Giovanna Beckert", pts:800 },
-  { rank:3, name:"Laura Moreschi", pts:600 },
-  { rank:3, name:"Milena Hortz Eckel", pts:600 },
-  { rank:3, name:"Valentina Calgaro", pts:600 },
-  { rank:6, name:"Clara Chamecki", pts:550 },
-  { rank:6, name:"Gabriela", pts:550 },
-  { rank:8, name:"Alice Bruel", pts:350 },
-  { rank:8, name:"Camila Yanaga", pts:350 },
-  { rank:8, name:"Sofia Moreira", pts:350 },
-  { rank:11, name:"Marina Perez", pts:300 },
-  { rank:12, name:"Isadora Freitas", pts:250 },
-  { rank:13, name:"Leticia Araujo da Silva", pts:200 },
-  { rank:14, name:"Isabela Coelho", pts:100 },
-  { rank:14, name:"Isabela Mattos", pts:100 },
-  { rank:14, name:"Maria Julia M.da Cunha", pts:100 },
-  { rank:17, name:"Duda", pts:50 },
-  { rank:17, name:"Eduarda Nery de Souza", pts:50 },
-  { rank:17, name:"Giovanna Pereira Caselato", pts:50 },
-  { rank:17, name:"Lara Tonet", pts:50 },
-  { rank:17, name:"Manuela Cobra Costa", pts:50 },
-  { rank:17, name:"Nicole Grobe Luprin", pts:50 },
-  { rank:17, name:"Paola Nery de Souza", pts:50 },
+  { rank:2, name:"Isadora Freitas", pts:800, note:"Desempate: maior nº de coroas" },
+  { rank:3, name:"Valentina Calgaro", pts:800, note:"Desempate: maior nº de participações" },
+  { rank:4, name:"Giovanna Beckert", pts:800 },
+  { rank:5, name:"Laura Moreschi", pts:650 },
+  { rank:6, name:"Milena Hortz Eckel", pts:600 },
+  { rank:7, name:"Clara Chamecki", pts:550 },
+  { rank:7, name:"Gabriela", pts:550 },
+  { rank:9, name:"Eduarda Nery de Souza", pts:400 },
+  { rank:10, name:"Alice Bruel", pts:350 },
+  { rank:10, name:"Camila Yanaga", pts:350 },
+  { rank:10, name:"Sofia Moreira", pts:350 },
+  { rank:10, name:"Marina Perez", pts:350 },
+  { rank:14, name:"Leticia Araujo da Silva", pts:200 },
+  { rank:15, name:"Isabela Coelho", pts:150 },
+  { rank:16, name:"Isabela Mattos", pts:100 },
+  { rank:16, name:"Maria Julia M.da Cunha", pts:100 },
+  { rank:18, name:"Duda", pts:50 },
+  { rank:18, name:"Giovanna Pereira Caselato", pts:50 },
+  { rank:18, name:"Lara Tonet", pts:50 },
+  { rank:18, name:"Manuela Cobra Costa", pts:50 },
+  { rank:18, name:"Nicole Grobe Luprin", pts:50 },
+  { rank:18, name:"Bianca Traiano", pts:50 },
+  { rank:18, name:"Thais Tinoco", pts:50 },
 ];
 
 const rankings = { C: rankC, D: rankD, E: rankE, Sub15: rankSub15 };
 
-// ─── LINKS DOS PDFs ──────────────────────────────────────────────
 const pdfLinks = {
-  C:     "https://drive.google.com/file/d/1z_LnrUdNM6fUeJT3X-gB6lSVoMLZwJ2c/view?usp=drive_link",
-  D:     "https://drive.google.com/file/d/1569cw1Ji-d8nfcMaPuSW3UWMro0Zczb7/view?usp=drive_link",
-  E:     "https://drive.google.com/file/d/1eeD3BbCS2s9avN-97bt0MCwuUH5xwulm/view?usp=drive_link",
-  Sub15: "https://drive.google.com/file/d/1cUZwPr_sLs_MTdyg2WhBGQv1qf_PY4Dp/view?usp=drive_link",
+  C:     "https://drive.google.com/file/d/1xEmC2I8mHtWFCK5A4k0UMEmGsSLEYLFZ/view?usp=sharing",
+  D:     "https://drive.google.com/file/d/1FIwmrXdz-fZqEZEIIeYE-H9-Ns_qSZjU/view?usp=drive_link",
+  E:     "https://drive.google.com/file/d/1FkFW-9wzU69tSRuRGmz9yBartKYoSSsn/view?usp=drive_link",
+  Sub15: "https://drive.google.com/file/d/1Pw_3gkVVy8ElUvDoh3xWdfUycxR2lwqh/view?usp=drive_link",
 };
 
-// ─── ETAPAS ─────────────────────────────────────────────────────
 const etapas = [
   { num:1,  data:"21/jan", local:"ARENA 3",               done:true  },
   { num:2,  data:"11/fev", local:"PAHRAGON",              done:true  },
@@ -754,7 +765,6 @@ const etapas = [
 
 const medalClr = ["#D4A017","#C0C0C0","#CD7F32"];
 
-// ─── COMPONENTES ─────────────────────────────────────────────────
 function Header({ activeTab, setActiveTab }) {
   const tabs = [
     { id:"ranking", icon:"👑", label:"RANKING" },
@@ -819,8 +829,8 @@ function Podium({ players }) {
   );
 }
 
-function RankItem({ p, i }) {
-  const isFinalist = p.rank <= 16;
+function RankItem({ p, i, finals = true }) {
+  const isFinalist = finals && p.rank <= 16;
   const isMedal    = i < 3;
   return (
     <div style={{
@@ -845,6 +855,7 @@ function RankItem({ p, i }) {
       }}>{p.rank}</div>
       <div style={{ flex:1 }}>
         <div style={{ fontWeight:700, fontSize:14, color:Q.dark }}>{p.name}</div>
+        {p.note && <div style={{ fontSize:10, color:Q.pinkD, fontStyle:"italic", marginTop:1 }}>{p.note}</div>}
         {isFinalist && <div style={{ fontSize:9, color:Q.limeD, fontWeight:700, letterSpacing:.5, marginTop:1 }}>👑 CLASSIFICADA PARA O FINALS</div>}
       </div>
       <div style={{ textAlign:"right" }}>
@@ -858,12 +869,11 @@ function RankItem({ p, i }) {
   );
 }
 
-// ─── ABAS ─────────────────────────────────────────────────────────
 function RankingTab() {
   const [cat,setCat] = useState("C");
   const data = rankings[cat] || [];
-  const counts = { C: 153, D: 250, E: 254, Sub15: 23 };
-  const etapasRealizadas = { C: 16, D: 16, E: 16, Sub15: 6 };
+  const counts = { C: 153, D: 250, E: 254, Sub15: 24 };
+  const etapasRealizadas = { C: 16, D: 16, E: 16, Sub15: 16 };
   const catLabels = { C: "CAT C", D: "CAT D", E: "CAT E", Sub15: "SUB 15" };
 
   return (
@@ -917,7 +927,7 @@ function RankingTab() {
 
       <Podium players={data.slice(0,3)} />
 
-      {/* Badge Finals */}
+      {cat !== "Sub15" && (
       <div style={{
         display:"flex", alignItems:"center", gap:8,
         background:`linear-gradient(135deg,${Q.lime}22,${Q.limeD}11)`,
@@ -929,9 +939,10 @@ function RankingTab() {
           <span style={{color:Q.limeD}}>👑 As 16 primeiras do ranking atual disputarão o Finals 2026</span>
         </div>
       </div>
+      )}
 
       <div>
-        {data.map((p,i)=><RankItem key={i} p={p} i={i} />)}
+        {data.map((p,i)=><RankItem key={i} p={p} i={i} finals={cat !== "Sub15"} />)}
       </div>
     </div>
   );
@@ -998,7 +1009,6 @@ function EtapasTab() {
   );
 }
 
-// ─── ROOT ──────────────────────────────────────────────────────────
 export default function App() {
   const [tab, setTab] = useState("ranking");
   return (
